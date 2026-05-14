@@ -1,0 +1,198 @@
+{
+  "batch_id": "B5",
+  "oranges": [
+    {
+      "orange_id": "B5-O1",
+      "marker_position": 1,
+      "defect_count": 1,
+      "affected_area_px": 797,
+      "affected_area_pct": 0.02,
+      "defect_types": [
+        "speck"
+      ],
+      "large_defect_count": 0,
+      "max_severity": 50.774843161856964,
+      "defects": [
+        {
+          "area_px": 797,
+          "bbox_px": [
+            828,
+            190,
+            65,
+            23
+          ],
+          "centroid_px": [
+            862.5382685069009,
+            202.04893350062736
+          ],
+          "severity": 50.774843161856964,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 60,
+          "label_confidence": 1.0,
+          "id": 2,
+          "defect_type": "speck",
+          "orange_id": "B5-O1",
+          "marker_position": 1
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Premium"
+    },
+    {
+      "orange_id": "B5-O2",
+      "marker_position": 2,
+      "defect_count": 3,
+      "affected_area_px": 1338,
+      "affected_area_pct": 0.03,
+      "defect_types": [
+        "speck"
+      ],
+      "large_defect_count": 0,
+      "max_severity": 47.17301587301587,
+      "defects": [
+        {
+          "area_px": 567,
+          "bbox_px": [
+            1959,
+            621,
+            23,
+            45
+          ],
+          "centroid_px": [
+            1967.2857142857142,
+            641.2045855379189
+          ],
+          "severity": 47.17301587301587,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 120,
+          "label_confidence": 1.0,
+          "id": 3,
+          "defect_type": "speck",
+          "orange_id": "B5-O2",
+          "marker_position": 2
+        },
+        {
+          "area_px": 360,
+          "bbox_px": [
+            632,
+            1636,
+            33,
+            15
+          ],
+          "centroid_px": [
+            647.7111111111111,
+            1642.8555555555556
+          ],
+          "severity": 44.96277777777778,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 120,
+          "label_confidence": 1.0,
+          "id": 4,
+          "defect_type": "speck",
+          "orange_id": "B5-O2",
+          "marker_position": 2
+        },
+        {
+          "area_px": 411,
+          "bbox_px": [
+            1979,
+            629,
+            19,
+            40
+          ],
+          "centroid_px": [
+            1986.2992700729926,
+            647.720194647202
+          ],
+          "severity": 31.20170316301703,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 120,
+          "label_confidence": 1.0,
+          "id": 5,
+          "defect_type": "speck",
+          "orange_id": "B5-O2",
+          "marker_position": 2
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Grade A"
+    },
+    {
+      "orange_id": "B5-O3",
+      "marker_position": 3,
+      "defect_count": 1,
+      "affected_area_px": 532,
+      "affected_area_pct": 0.01,
+      "defect_types": [
+        "speck"
+      ],
+      "large_defect_count": 0,
+      "max_severity": 53.566071428571426,
+      "defects": [
+        {
+          "area_px": 532,
+          "bbox_px": [
+            1455,
+            162,
+            48,
+            21
+          ],
+          "centroid_px": [
+            1478.4793233082708,
+            172.33646616541353
+          ],
+          "severity": 53.566071428571426,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 180,
+          "label_confidence": 1.0,
+          "id": 1,
+          "defect_type": "speck",
+          "orange_id": "B5-O3",
+          "marker_position": 3
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Premium"
+    }
+  ],
+  "orange_slots": [
+    {
+      "orange_id": "B5-O1",
+      "marker_position": 1,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B5-O2",
+      "marker_position": 2,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B5-O3",
+      "marker_position": 3,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B5-O4",
+      "marker_position": 4,
+      "status": "empty"
+    }
+  ]
+}

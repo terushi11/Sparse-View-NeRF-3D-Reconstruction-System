@@ -1,0 +1,146 @@
+[
+  {
+    "area_px": 1095,
+    "bbox_px": [
+      1703,
+      1075,
+      43,
+      56
+    ],
+    "centroid_px": [
+      1722.7497716894977,
+      1105.4009132420092
+    ],
+    "severity": 51.42397260273973,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 180,
+    "label_confidence": 1.0,
+    "id": 1,
+    "defect_type": "speck",
+    "orange_id": "B4-O3",
+    "marker_position": 3
+  },
+  {
+    "area_px": 1092,
+    "bbox_px": [
+      828,
+      1336,
+      48,
+      37
+    ],
+    "centroid_px": [
+      851.1309523809524,
+      1356.1529304029305
+    ],
+    "severity": 50.95302197802198,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 60,
+    "label_confidence": 1.0,
+    "id": 2,
+    "defect_type": "speck",
+    "orange_id": "B4-O1",
+    "marker_position": 1
+  },
+  {
+    "area_px": 497,
+    "bbox_px": [
+      1742,
+      1122,
+      20,
+      38
+    ],
+    "centroid_px": [
+      1751.9778672032194,
+      1140.722334004024
+    ],
+    "severity": 45.145070422535206,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 180,
+    "label_confidence": 1.0,
+    "id": 3,
+    "defect_type": "speck",
+    "orange_id": "B4-O3",
+    "marker_position": 3
+  },
+  {
+    "area_px": 340,
+    "bbox_px": [
+      234,
+      861,
+      24,
+      24
+    ],
+    "centroid_px": [
+      245.21176470588236,
+      872.6764705882352
+    ],
+    "severity": 42.05867647058824,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 120,
+    "label_confidence": 1.0,
+    "id": 4,
+    "defect_type": "speck",
+    "orange_id": "B4-O2",
+    "marker_position": 2
+  },
+  {
+    "area_px": 443,
+    "bbox_px": [
+      1951,
+      139,
+      19,
+      43
+    ],
+    "centroid_px": [
+      1960.7223476297968,
+      158.2528216704289
+    ],
+    "severity": 40.40801354401806,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 240,
+    "label_confidence": 1.0,
+    "id": 5,
+    "defect_type": "speck",
+    "orange_id": "B4-O4",
+    "marker_position": 4
+  },
+  {
+    "area_px": 221,
+    "bbox_px": [
+      820,
+      258,
+      18,
+      18
+    ],
+    "centroid_px": [
+      827.4841628959276,
+      265.17194570135746
+    ],
+    "severity": 35.21334841628959,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 120,
+    "label_confidence": 1.0,
+    "id": 6,
+    "defect_type": "speck",
+    "orange_id": "B4-O2",
+    "marker_position": 2
+  }
+]

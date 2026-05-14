@@ -1,0 +1,6 @@
+{
+  "glb": "/runtime/latest_model.glb",
+  "defects": "/runtime/latest_defects.json",
+  "updated_at": "20260423_090017",
+  "oranges": "/runtime/latest_oranges.json"
+}

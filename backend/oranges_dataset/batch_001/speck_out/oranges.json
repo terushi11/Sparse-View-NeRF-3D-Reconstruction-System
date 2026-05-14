@@ -1,0 +1,248 @@
+{
+  "batch_id": "B1",
+  "oranges": [
+    {
+      "orange_id": "B1-O1",
+      "marker_position": 1,
+      "defect_count": 1,
+      "affected_area_px": 255,
+      "affected_area_pct": 0.01,
+      "defect_types": [
+        "speck"
+      ],
+      "large_defect_count": 0,
+      "max_severity": 42.94607843137255,
+      "defects": [
+        {
+          "area_px": 255,
+          "bbox_px": [
+            1603,
+            146,
+            21,
+            16
+          ],
+          "centroid_px": [
+            1613.407843137255,
+            153.97254901960784
+          ],
+          "severity": 42.94607843137255,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 60,
+          "label_confidence": 1.0,
+          "id": 5,
+          "defect_type": "speck",
+          "orange_id": "B1-O1",
+          "marker_position": 1
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Premium"
+    },
+    {
+      "orange_id": "B1-O2",
+      "marker_position": 2,
+      "defect_count": 2,
+      "affected_area_px": 567,
+      "affected_area_pct": 0.01,
+      "defect_types": [
+        "mold",
+        "speck"
+      ],
+      "large_defect_count": 1,
+      "max_severity": 56.555865102639295,
+      "defects": [
+        {
+          "area_px": 341,
+          "bbox_px": [
+            1702,
+            1144,
+            16,
+            31
+          ],
+          "centroid_px": [
+            1709.4017595307919,
+            1159.0058651026393
+          ],
+          "severity": 56.555865102639295,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 120,
+          "label_confidence": 1.0,
+          "id": 1,
+          "defect_type": "mold",
+          "orange_id": "B1-O2",
+          "marker_position": 2
+        },
+        {
+          "area_px": 226,
+          "bbox_px": [
+            627,
+            1669,
+            24,
+            16
+          ],
+          "centroid_px": [
+            638.3893805309734,
+            1676.9734513274336
+          ],
+          "severity": 34.51991150442478,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 120,
+          "label_confidence": 1.0,
+          "id": 7,
+          "defect_type": "speck",
+          "orange_id": "B1-O2",
+          "marker_position": 2
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Reject"
+    },
+    {
+      "orange_id": "B1-O3",
+      "marker_position": 3,
+      "defect_count": 4,
+      "affected_area_px": 3481,
+      "affected_area_pct": 0.08,
+      "defect_types": [
+        "bruise",
+        "speck"
+      ],
+      "large_defect_count": 1,
+      "max_severity": 51.987339055793996,
+      "defects": [
+        {
+          "area_px": 466,
+          "bbox_px": [
+            85,
+            866,
+            22,
+            28
+          ],
+          "centroid_px": [
+            96.45708154506438,
+            877.5751072961374
+          ],
+          "severity": 51.987339055793996,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 180,
+          "label_confidence": 1.0,
+          "id": 2,
+          "defect_type": "speck",
+          "orange_id": "B1-O3",
+          "marker_position": 3
+        },
+        {
+          "area_px": 2316,
+          "bbox_px": [
+            1087,
+            224,
+            56,
+            66
+          ],
+          "centroid_px": [
+            1113.7551813471503,
+            255.04188255613127
+          ],
+          "severity": 47.629037132987904,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 180,
+          "label_confidence": 1.0,
+          "id": 3,
+          "defect_type": "bruise",
+          "orange_id": "B1-O3",
+          "marker_position": 3
+        },
+        {
+          "area_px": 403,
+          "bbox_px": [
+            1481,
+            710,
+            22,
+            28
+          ],
+          "centroid_px": [
+            1489.7543424317619,
+            724.2406947890819
+          ],
+          "severity": 43.22828784119107,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 180,
+          "label_confidence": 1.0,
+          "id": 4,
+          "defect_type": "speck",
+          "orange_id": "B1-O3",
+          "marker_position": 3
+        },
+        {
+          "area_px": 296,
+          "bbox_px": [
+            863,
+            794,
+            17,
+            26
+          ],
+          "centroid_px": [
+            870.8851351351351,
+            807.293918918919
+          ],
+          "severity": 37.17787162162162,
+          "img_size": [
+            2048,
+            2048
+          ],
+          "matched_label": 180,
+          "label_confidence": 1.0,
+          "id": 6,
+          "defect_type": "speck",
+          "orange_id": "B1-O3",
+          "marker_position": 3
+        }
+      ],
+      "summary_source": "backend",
+      "grouping_method": "orange_id_map",
+      "classification": "Grade B"
+    }
+  ],
+  "orange_slots": [
+    {
+      "orange_id": "B1-O1",
+      "marker_position": 1,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B1-O2",
+      "marker_position": 2,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B1-O3",
+      "marker_position": 3,
+      "status": "occupied"
+    },
+    {
+      "orange_id": "B1-O4",
+      "marker_position": 4,
+      "status": "empty"
+    }
+  ]
+}

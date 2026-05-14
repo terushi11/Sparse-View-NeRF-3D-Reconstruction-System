@@ -1,0 +1,98 @@
+[
+  {
+    "area_px": 386,
+    "bbox_px": [
+      1676,
+      322,
+      38,
+      15
+    ],
+    "centroid_px": [
+      1693.5259067357513,
+      329.35492227979273
+    ],
+    "severity": 50.09170984455959,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 120,
+    "label_confidence": 1.0,
+    "id": 1,
+    "defect_type": "speck",
+    "orange_id": "B6-O2",
+    "marker_position": 2
+  },
+  {
+    "area_px": 331,
+    "bbox_px": [
+      980,
+      907,
+      17,
+      26
+    ],
+    "centroid_px": [
+      988.7703927492447,
+      919.1812688821752
+    ],
+    "severity": 47.97719033232628,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 120,
+    "label_confidence": 1.0,
+    "id": 2,
+    "defect_type": "speck",
+    "orange_id": "B6-O2",
+    "marker_position": 2
+  },
+  {
+    "area_px": 294,
+    "bbox_px": [
+      1244,
+      854,
+      19,
+      17
+    ],
+    "centroid_px": [
+      1252.9795918367347,
+      862.156462585034
+    ],
+    "severity": 42.45663265306123,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 240,
+    "label_confidence": 1.0,
+    "id": 3,
+    "defect_type": "speck",
+    "orange_id": "B6-O4",
+    "marker_position": 4
+  },
+  {
+    "area_px": 252,
+    "bbox_px": [
+      1915,
+      148,
+      17,
+      24
+    ],
+    "centroid_px": [
+      1921.9642857142858,
+      158.51190476190476
+    ],
+    "severity": 41.51607142857143,
+    "img_size": [
+      2048,
+      2048
+    ],
+    "matched_label": 60,
+    "label_confidence": 1.0,
+    "id": 4,
+    "defect_type": "speck",
+    "orange_id": "B6-O1",
+    "marker_position": 1
+  }
+]
